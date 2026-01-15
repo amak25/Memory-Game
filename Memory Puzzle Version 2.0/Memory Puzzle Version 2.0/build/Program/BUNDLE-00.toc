@@ -1,0 +1,4 @@
+([('Wheria',
+   '/Users/aaron/Documents/Documents - Aaron’s MacBook Pro/Portfolio/Memory '
+   'Puzzle Game/Memory Puzzle Version 2.0/dist/Wheria',
+   'EXECUTABLE')],)
